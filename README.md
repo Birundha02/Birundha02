@@ -62,3 +62,25 @@ I'm an Information Technology student passionate about software development, pro
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Birundha02&theme=tokyonight&hide_border=true"/>
 </p>
+
+
+---
+
+## Featured Projects
+
+### AI-Driven Project Discovery Platform
+An AI-powered platform designed to discover similar projects, analyse project similarities, identify innovation gaps, and provide intelligent recommendations.
+
+**Technologies:** Python, Flask, SQLite, SBERT, FAISS
+
+### SkillSwap
+A collaborative learning platform concept that connects students who want to exchange technical skills and knowledge.
+
+**Technologies:** SQL, HTML, CSS, JavaScript
+
+### Java DSA Practice
+A collection of Java programming exercises focused on strengthening problem-solving skills and understanding Data Structures and Algorithms.
+
+**Topics:** Arrays, Loops, Methods, Object-Oriented Programming
+
+---
