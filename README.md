@@ -74,14 +74,6 @@ An AI-powered platform designed to discover similar projects, analyse project si
 **Technologies:** Python, Flask, SQLite, SBERT, FAISS
 
 
-## 🏆 Achievements & Participation
-
-- Earned **17th place** at an International Conference hosted by Panimalar Engineering College for contributing to the **Safe Plus App** project.
-
-- Selected among the **Top 60 teams** in an Ideathon for presenting the innovative concept **IoT-Powered Women Safety Chip**.
-
-- Participated in the **National-Level Youth Hackathon Competition** at the **Youth United Festival**, gaining experience in collaborative problem-solving and innovation.
-
 ### SkillSwap
 A collaborative learning platform concept that connects students who want to exchange technical skills and knowledge.
 
@@ -93,3 +85,11 @@ A collection of Java programming exercises focused on strengthening problem-solv
 **Topics:** Arrays, Loops, Methods, Object-Oriented Programming
 
 ---
+
+## 🏆 Achievements & Participation
+
+- Earned **17th place** at an International Conference hosted by Panimalar Engineering College for contributing to the **Safe Plus App** project.
+
+- Selected among the **Top 60 teams** in an Ideathon for presenting the innovative concept **IoT-Powered Women Safety Chip**.
+
+- Participated in the **National-Level Youth Hackathon Competition** at the **Youth United Festival**, gaining experience in collaborative problem-solving and innovation.
